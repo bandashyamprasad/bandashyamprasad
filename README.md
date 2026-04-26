@@ -32,7 +32,7 @@ I’m all about learning fast, building fast, and figuring things out along the 
 ---
 
 ### 🌐 Find Me Around the Web  
-- 🐙 GitHub:[https://github.com/yourusername ](https://github.com/bandashyamprasad) 
+- 🐙 GitHub:(https://github.com/bandashyamprasad) 
 - 💌 Email: bandashyamprasad@gmail.com  
 - 🔗 https://linkedin.com/in/shyam-prasad-banda
 
